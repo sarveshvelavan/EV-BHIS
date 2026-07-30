@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.pkl
+
+# Node
+node_modules/
+dashboard/node_modules/
+dashboard/dist/
+
+# Temp files
+*.tmp
+template_dump.txt
+docx_output.txt
+test_cert.py
+inspect_template.py
+test_output_cert.pdf
