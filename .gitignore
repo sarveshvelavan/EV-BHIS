@@ -1,18 +1,37 @@
-# Python
-__pycache__/
-*.pyc
+# ---------------- Python environments ----------------
 .venv/
-*.pkl
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
 
-# Node
+# ---------------- Node ----------------
 node_modules/
-dashboard/node_modules/
 dashboard/dist/
+dist/
+build/
 
-# Temp files
+# ---------------- IDE / OS ----------------
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------- Temp / junk ----------------
 *.tmp
-template_dump.txt
-docx_output.txt
-test_cert.py
-inspect_template.py
-test_output_cert.pdf
+~$*
+~WRL*
+*.bak
+*.swp
+
+# ---------------- Archives excluded (redundant with folders) ----------------
+/MINI PROJECT FINAL 1.zip
+/panasonic battery dataset.zip
+/Ev_battery_health_dashboard.zip
+
+# ---------------- Raw Panasonic 18650PF dataset (1.4 GB, kept local) ----------------
+/MINI PROJECT FINAL 1/data/external/panasonic_18650pf/
+/MINI PROJECT FINAL 1/panasonic battery dataset/
+*.mat

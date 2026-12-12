@@ -1,0 +1,25 @@
+check the following in paper 
+- Font size 
+- Page number 1 diagram in light theme 	
+- dashboard image in page 2 , its figure name is slightly misaligned 
+- Savitzky Golay in page 3 - add in dictionary | Nucleo also in abstract 
+- references has been ubnormall removed , check to it 
+- margin alignment needs to be looked
+- dV/dt - add it as latex equation in word 
+
+
+
+Page 4 : column 2
+" problem; they're resilient to minor collinearity among voltage features, aren't easily overfit if max_depth is reasonable, and produce useful feature importances to help sanity check the model [1], [8].
+The data is then split into an 80/20 train-test split which is stratified on the load condition in order that the load conditions are represented in equal measure in the training set and test set. A gridsearch on the variables nestimators (100-300), maxdepth (8-16) and minsamplesleaf (1-4) returned nestimators=200, maxdepth=12 and minsamplesleaf=2 as the values for the chosen parameters and the model is saved using joblib so that it is ready to be deployed. " -- check for the red lines in word 
+
+
+
+
+- Title header should be altered , like
+ 
+Dr. P Sebastian Vindro jude 
+Department of Electrical and Electronics Engineering 
+Coimbatore 641-019 , Tamil Nadu , Coimbatore
+Sri Ramakrishna Engineering College
+<email_id>      ----- Similar for all four authors ( Sebastian sir , Pabitra Santra , Parameswaran , Sarvesh ) 

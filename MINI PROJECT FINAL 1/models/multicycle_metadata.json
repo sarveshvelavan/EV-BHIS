@@ -1,0 +1,87 @@
+{
+  "dataset_type": "Synthetic Multi-Cycle Degradation Telemetry (Phase I Corrected)",
+  "random_seed": 42,
+  "features": [
+    "cycle_number",
+    "internal_resistance_ohm",
+    "voltage_mean",
+    "voltage_max",
+    "voltage_std",
+    "voltage_slope",
+    "current_mean",
+    "current_std",
+    "temperature_mean",
+    "temperature_max",
+    "temperature_rise",
+    "discharge_duration_s",
+    "energy_wh_approx",
+    "dv_dt_mean"
+  ],
+  "train_batteries": [
+    "BAT_01",
+    "BAT_02",
+    "BAT_03",
+    "BAT_04",
+    "BAT_05",
+    "BAT_06",
+    "BAT_07",
+    "BAT_08",
+    "BAT_09",
+    "BAT_10",
+    "BAT_11",
+    "BAT_12"
+  ],
+  "unseen_test_batteries": [
+    "BAT_13",
+    "BAT_14",
+    "BAT_15",
+    "BAT_16"
+  ],
+  "reference_capacity_ah": 2.5,
+  "eol_threshold_soh_pct": 80.0,
+  "soh_model": {
+    "name": "HistGradientBoosting",
+    "metrics": {
+      "MAE": 0.9299,
+      "RMSE": 1.2109,
+      "R2": 0.9797
+    },
+    "comparison": {
+      "HistGradientBoosting": {
+        "MAE": 0.9299,
+        "RMSE": 1.2109,
+        "R2": 0.9797
+      }
+    }
+  },
+  "rul_model": {
+    "name": "GradientBoosting",
+    "metrics": {
+      "MAE": 21.3819,
+      "RMSE": 28.7698,
+      "R2": 0.9305
+    },
+    "comparison": {
+      "HistGradientBoosting": {
+        "MAE": 21.3461,
+        "RMSE": 29.6068,
+        "R2": 0.9264
+      },
+      "RandomForest": {
+        "MAE": 22.4737,
+        "RMSE": 31.0885,
+        "R2": 0.9188
+      },
+      "GradientBoosting": {
+        "MAE": 21.3819,
+        "RMSE": 28.7698,
+        "R2": 0.9305
+      },
+      "Ridge": {
+        "MAE": 31.2458,
+        "RMSE": 36.7384,
+        "R2": 0.8866
+      }
+    }
+  }
+}

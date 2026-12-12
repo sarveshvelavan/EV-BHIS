@@ -1,0 +1,17 @@
+# Local ignores for the main application.
+# Global rules live in the repository-root .gitignore.
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node
+node_modules/
+dashboard/dist/
+
+# Temp files
+*.tmp
+template_dump.txt
+docx_output.txt
+test_output_cert.pdf
